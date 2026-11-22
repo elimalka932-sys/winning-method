@@ -61,8 +61,8 @@ async function handle(request, env, ctx) {
   // 2) פונים ל-API
   const host = env.API_HOST || DEFAULT_HOST;
   const headers = host.includes("rapidapi")
-    ? { "x-rapidapi-key": env.API_KEY, "x-rapidapi-host": host }
-    : { "x-apisports-key": env.API_KEY };
+    ? { "x-rapidapi-key": (env.API_KEY || env.AF_KEY), "x-rapidapi-host": host }
+    : { "x-apisports-key": (env.API_KEY || env.AF_KEY) };
 
   let data = null;
   let problem = null;
