@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1550206,Sassuolo - Genoa,2026-11-22T14:00:00+00:00,2,2.7,0.445,0.505,0.355,2.25,0.202,1.41,1.98
+1552821,Lorient - Rennes,2026-11-22T16:15:00+00:00,1,2.9,0.414,0.474,0.324,2.42,0.2,1.64,1.18
+1557472,Hull City - Brighton,2026-11-22T14:00:00+00:00,Under 2.5,2.1,0.566,0.641,0.452,1.77,0.188,0.73,1.41
