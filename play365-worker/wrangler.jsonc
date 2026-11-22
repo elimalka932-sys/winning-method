@@ -1,0 +1,6 @@
+{
+  "name": "play365-live",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "keep_vars": true
+}
