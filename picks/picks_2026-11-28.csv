@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1555549,Beitar Jerusalem - Hapoel Katamon,2026-11-28T18:15:00+00:00,2,6.0,0.208,0.247,0.15,4.81,0.248,1.78,1.15
+1552835,Paris Saint Germain - Lorient,2026-11-28T19:45:00+00:00,X,6.5,0.187,0.214,0.146,5.35,0.215,1.97,0.99
+1570466,Elche - Atletico Madrid,2026-11-28T17:30:00+00:00,X,4.75,0.253,0.289,0.2,3.95,0.203,0.85,1.28
