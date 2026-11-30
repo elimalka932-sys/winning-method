@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1555554,Maccabi Netanya - Hapoel Beer Sheva,2026-11-30T18:00:00+00:00,1,2.75,0.428,0.498,0.324,2.33,0.178,1.76,1.22
+1550212,Lecce - Atalanta,2026-11-30T17:30:00+00:00,1,4.0,0.284,0.316,0.236,3.52,0.137,1.59,1.98
+1550208,Cagliari - AC Milan,2026-11-30T19:45:00+00:00,Over 2.5,1.91,0.577,0.629,0.5,1.73,0.102,1.24,1.99
