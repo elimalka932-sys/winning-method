@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1557495,Newcastle - Manchester United,2026-12-02T20:15:00+00:00,1,2.35,0.504,0.57,0.404,1.99,0.184,2.08,1.21
+1557488,Bournemouth - Brighton,2026-12-02T20:15:00+00:00,BTTS No,2.38,0.491,0.558,0.391,2.04,0.169,1.55,0.83
+1557490,Chelsea - Crystal Palace,2026-12-02T19:30:00+00:00,2,4.75,0.245,0.276,0.199,4.08,0.165,2.13,1.52
