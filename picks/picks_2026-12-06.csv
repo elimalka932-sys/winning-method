@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1570475,Atletico Madrid - Real Betis,2026-12-06T20:00:00+00:00,Under 2.5,2.62,0.475,0.548,0.364,2.11,0.244,1.27,1.21
+1555563,Beitar Jerusalem - Hapoel Beer Sheva,2026-12-06T18:30:00+00:00,1,2.38,0.517,0.611,0.377,1.93,0.231,2.05,1.02
+1550217,AC Milan - Parma,2026-12-06T19:45:00+00:00,BTTS Yes,2.1,0.549,0.62,0.443,1.82,0.153,2.4,1.16
