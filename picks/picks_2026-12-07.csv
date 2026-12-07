@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1550219,Fiorentina - Cagliari,2026-12-07T19:45:00+00:00,2,4.75,0.242,0.271,0.198,4.14,0.148,1.73,1.23
+1570481,Sevilla - Malaga,2026-12-07T20:00:00+00:00,BTTS Yes,1.95,0.58,0.647,0.48,1.72,0.131,2.07,1.36
+1550226,Venezia - Sassuolo,2026-12-07T17:30:00+00:00,1,2.3,0.46,0.489,0.416,2.17,0.058,1.61,1.12
