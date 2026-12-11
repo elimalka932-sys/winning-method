@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1552847,Auxerre - Toulouse,2026-12-11T19:45:00+00:00,1,4.2,0.288,0.329,0.225,3.48,0.208,1.36,1.6
+1570486,Elche - Sevilla,2026-12-11T20:00:00+00:00,Over 2.5,1.91,0.622,0.704,0.5,1.61,0.189,1.32,2.32
+1575253,Hamburger SV - FC Schalke 04,2026-12-11T19:30:00+00:00,1,2.25,0.518,0.581,0.422,1.93,0.164,1.79,0.9
