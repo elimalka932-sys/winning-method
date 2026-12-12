@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1570484,Real Betis - Racing Santander,2026-12-12T20:00:00+00:00,Under 2.5,3.5,0.352,0.406,0.271,2.84,0.233,1.77,1.32
+1575251,VfB Stuttgart - Union Berlin,2026-12-12T14:30:00+00:00,2,6.5,0.186,0.214,0.145,5.37,0.212,1.78,1.02
+1552852,Paris Saint Germain - Paris FC,2026-12-12T16:15:00+00:00,Under 2.5,2.75,0.433,0.493,0.344,2.31,0.191,1.71,0.98
