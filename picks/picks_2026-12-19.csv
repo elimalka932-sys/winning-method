@@ -1,0 +1,4 @@
+fixture_id,match,kickoff,market,odds,model_prob,raw_model_prob,market_prob,fair_odds,edge,xg_home,xg_away
+1555580,Ironi Tiberias - Ironi Kiryat Shmona,2026-12-19T16:00:00+00:00,Under 2.5,2.0,0.611,0.703,0.474,1.64,0.223,1.04,0.87
+1557523,Liverpool - Tottenham,2026-12-19T17:30:00+00:00,Under 2.5,2.62,0.456,0.518,0.364,2.19,0.196,1.44,1.17
+1575258,RB Leipzig - Borussia Dortmund,2026-12-19T17:30:00+00:00,2,3.5,0.333,0.377,0.266,3.01,0.165,2.1,1.99
